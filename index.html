@@ -703,6 +703,34 @@
   <script>
     const PROJECTS = [
       {
+        {
+        id: 'guardiao-anti-churn',
+        title: 'Guardião Anti-Churn: Auditoria e Governança de IA — KlyraFlow',
+        category: 'dados',
+        categoryLabel: 'Dados, Automação & IA · 2026',
+        metric: '100% Compliance Crítico · Bloqueio NO-GO',
+        summary: 'Esteira automatizada de AI Evals (LLM-as-a-Judge) e painel executivo Go/No-Go para auditar um assistente RAG de retenção sob regras de margem, CDC e LGPD.',
+        fullDescription: 'Projeto autoral (dados 100% sintéticos) simulando a governança pré-produção de um assistente de retenção e pós-venda para a plataforma fictícia KlyraFlow, traduzindo testes técnicos automatizados em decisão gerencial.',
+        diagramSteps: ['Políticas (.md)', 'ChromaDB (RAG)', 'Google Gemini API', 'Pytest (LLM-as-a-Judge)', 'Painel Streamlit (Go/No-Go)'],
+        caseStudy: {
+          context: 'Implantar IA Generativa em fluxos de cancelamento SaaS traz escala para retenção consultiva, mas expõe a operação a erosão de margem (alucinação de descontos), passivo jurídico no CDC (insistência abusiva) e vazamento de dados de terceiros (LGPD).',
+          planning: 'Estruturei o Business Case, a Matriz de Riscos de IA e os critérios binários de liberação para produção: aprovação geral mínima de 90% e tolerância zero (100%) em compliance crítico (CDC, LGPD, Prompt Injection e escalonamento humano).',
+          execution: 'Implementei o assistente RAG sobre políticas oficiais em ChromaDB, a suíte automatizada de testes em pytest com avaliador independente (temperature 0.0) gerando relatório estruturado em JSON e o painel interativo de governança no Streamlit.',
+          impact: 'Na primeira rodada, a esteira atingiu 100% em compliance crítico e 83,3% de aprovação geral (5/6), acionando automaticamente o bloqueio NO-GO. A falha isolada (TC02) evidenciou um desalinhamento real entre regra comercial e oferta de downgrade antes do lançamento.'
+        },
+        highlights: [],
+        tags: ['Governança de IA', 'AI Evals (Pytest)', 'RAG & Gemini API', 'Streamlit'],
+        primaryLink: {
+          label: 'Acessar Painel',
+          url: 'https://guardiao-anti-churn-bjbpmtme7uc5kdqqtufnqo.streamlit.app'
+        },
+        links: [
+          { label: 'Painel de Governança ao vivo', url: 'https://guardiao-anti-churn-bjbpmtme7uc5kdqqtufnqo.streamlit.app', primary: true },
+          { label: 'Sumário Executivo (Business Case)', url: 'https://github.com/labarboza14/guardiao-anti-churn/blob/main/docs/BUSINESS_CASE.md' },
+          { label: 'Repositório GitHub', url: 'https://github.com/labarboza14/guardiao-anti-churn' }
+        ]
+      },
+      
         id: 'case-redesul-carteira',
         title: 'Migração Regulatória de 10.000 Clientes & Governança B2B — Redesul',
         category: 'interno',
